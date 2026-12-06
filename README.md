@@ -4,12 +4,13 @@ Este repositório é o Desafio de Projeto que fecha o Bootcamp [Neo4j Certified 
 
 ## Minha Certificação
 
-- **Nome:** Seu Nome
-- **Certificado:** https://graphacademy.neo4j.com/c/seu-codigo
-
+- **Nome:** Rafael Pagels
+- **Certificado:** [Neo4j Certified Professional](https://graphacademy.neo4j.com/c/f016012b-d333-4902-855a-371c3579f0b7)
 ## Como Foi a Jornada (opcional)
 
-Em poucas linhas, conte como você se preparou, qual tema da prova deu mais trabalho e o que vem a seguir.
+Desde meu primeiro bootcamp pela DIO (Análise de Dados com Grafos – Neo4j), percebi o potencial dessa ferramenta e me apaixonei pela tecnologia, decidindo me aprofundar cada vez mais.
+Meses depois, surgiu uma nova oportunidade pela DIO, com foco na certificação oficial, e decidi que era o momento ideal para conquistar esse objetivo.
+Agora, quero continuar aprimorando meus conhecimentos e aplicar o Neo4j futuramente na minha carreira como Engenheiro de Dados.
 
 ## Como Entregar
 
